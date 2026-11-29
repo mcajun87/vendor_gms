@@ -100,19 +100,19 @@ PRODUCT_PACKAGES += Launcher3QuickStep
 
 # 自研 App，全部来自真机已通过验证的 APK。
 PRODUCT_PACKAGES += \
-    D1xDialer \
-    D1xMms \
-    D1xContacts \
-    D1xClock \
-    D1xCamera \
-    D1xGallery \
-    D1xBrowser \
-    D1xCalculator \
-    D1xFileManager \
-    D1xCompass \
-    D1xIsland \
-    D1xRecorder \
-    D1xWeather
+    EvolutionXDialer \
+    EvolutionXMms \
+    EvolutionXContacts \
+    EvolutionXClock \
+    EvolutionXCamera \
+    EvolutionXGallery \
+    EvolutionXBrowser \
+    EvolutionXCalculator \
+    EvolutionXFileManager \
+    EvolutionXCompass \
+    EvolutionXIsland \
+    EvolutionXRecorder \
+    EvolutionXWeather
 
 # 被移除的 NexusLauncherRelease 不能继续留在 dexpreopt 列表里。
 PRODUCT_DEXPREOPT_SPEED_APPS := $(filter-out \
